@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Ayoub El-kiri — Offensive Security</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--
+        HOW TO EDIT:
+        Open this file in any text editor.
+        Change the text between the tags in each section
+        (About, Experience, Projects, Contact).
+
+        Skills are in the S = {...} list and certifications
+        in the C = [...] list near the bottom, inside <script>.
+
+        Replace the yourname / you@example.com links with your own.
+    -->
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header>
+        <div class="w">
+            <a class="logo" href="#top">ayoub.elkiri</a>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#ctfs">CTFs</a></li>
+                <li><a href="#bounty">Bug bounty</a></li>
+                <li><a href="#writeups">Writeups</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme" type="button" aria-label="Toggle light and dark theme">
+                theme
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- =========================================
+             HERO
+        ========================================== -->
+
+        <div class="hero" id="top">
+            <canvas id="net" aria-hidden="true"></canvas>
+
+            <div class="w">
+                <p class="prompt">
+                    <b>$</b> whoami →
+                    <span id="role"></span>
+                    <span class="caret"></span>
+                </p>
+
+                <h1 aria-label="Ayoub El-kiri">
+                    <span id="n1">Ayoub</span>
+                    <span id="n2" class="o">El-kiri</span>
+                </h1>
+
+                <p class="lead">
+                    Cybersecurity learner focused on offensive security. I like finding out how things break, in safe and authorized environments, so they can be fixed.
+                </p>
+
+                <div class="btns">
+                    <a class="btn p" href="#contact">Hire me</a>
+                    <a class="btn" href="#bounty">See the work</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========================================
+             ABOUT
+        ========================================== -->
+
+        <section id="about">
+            <div class="w">
+                <h2>Curious about<br>how things break.</h2>
+
+                <p class="sub">
+                    Move your cursor over the network above. That’s how I look at every environment: what’s connected, what’s exposed, what’s next.
+                </p>
+
+                <div class="ab">
+                    <div>
+                        <figure class="ph" id="photo">
+                            <div class="pf">
+                                <img src="images/profile.jpg" alt="Ayoub El-kiri">
+                            </div>
+                        </figure>
+
+                        <p>
+                            I’m Ayoub, a cybersecurity learner with a focus on offensive security. I enjoy understanding how systems fail and how attackers think, and I always practice within legal, authorized and safe environments.
+                        </p>
+
+                        <p>
+                            I spend most of my time on TryHackMe, PortSwigger Academy labs and CTFs like picoCTF. I’m still learning and improving every day.
+                        </p>
+                    </div>
+
+                    <div class="term">
+                        <i>
+                            <s></s>
+                            <s></s>
+                            <s></s>
+                        </i>
+
+                        <div>
+                            <em>$</em> cat profile.txt<br>
+                            <span>location</span>  Tetouan, Morocco<br>
+                            <span>focus</span>     Offensive security · Pentesting<br>
+                            <span>education</span> Self-taught<br>
+                            <span>languages</span> Arabic(Native), French(beginner), English(Fluent)<br>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             SKILLS
+        ========================================== -->
+
+        <section id="skills">
+            <div class="w">
+                <h2>Skills map</h2>
+
+                <p class="sub">
+                    Tools grouped by the job they do. The bar shows how deep I go.
+                </p>
+
+                <div class="mx" id="mx"></div>
+
+                <div class="key">
+                    <span>50% = working knowledge</span>
+                    <span>75% = comfortable</span>
+                    <span>90%+ = daily driver</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             CTFs
+        ========================================== -->
+
+        <!-- =========================================
+             PROJECTS
+        ========================================== -->
+
+        <section id="projects">
+            <div class="w">
+                <h2>Projects</h2>
+                <p class="sub">Practical security tools and experiments I have been building.</p>
+
+                <a class="pj" href="#projects">
+                    <div>
+                        <h3>Web Crawler</h3>
+                        <em>Web security · Reconnaissance</em>
+                    </div>
+                    <p>A web crawling project focused on exploring websites and collecting URLs to help map an application's attack surface during authorized security testing.</p>
+                </a>
+
+                <a class="pj" href="#projects">
+                    <div>
+                        <h3>LFI Scanner</h3>
+                        <em>Web security · Vulnerability testing</em>
+                    </div>
+                    <p>A scanner project focused on checking web application parameters for potential Local File Inclusion (LFI) issues in authorized testing environments.</p>
+                </a>
+            </div>
+        </section>
+
+        <section id="ctfs">
+            <div class="w">
+                <h2>CTFs</h2>
+
+                <p class="sub">
+                    Platforms and competitions where I practice.
+                </p>
+
+                <div class="lst">
+                    <div class="ctf">
+                        <h3>TryHackMe</h3>
+                        <span class="t">Rooms and challenges</span>
+                        <span class="rk">Top 1%</span>
+                        <a href="https://tryhackme.com/p/LZR404">Profile</a>
+                    </div>
+
+                    <div class="ctf">
+                        <h3>PortSwigger Academy</h3>
+                        <span class="t"></span>
+                        <span class="rk"></span>
+                        <a href="https://portswigger.net/web-security">Academy</a>
+                    </div>
+
+                    <div class="ctf">
+                        <h3>picoCTF</h3>
+                        <span class="t"></span>
+                        <span class="rk"></span>
+                        <a href="https://play.picoctf.org">picoCTF</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             BUG BOUNTY REPORTS
+        ========================================== -->
+
+        <section id="bounty">
+            <div class="w">
+                <h2>Bug bounty reports</h2>
+
+                <p class="sub">
+                    Vulnerabilities I found and reported responsibly.
+                </p>
+
+                <div class="bbs">
+                    <article class="rep">
+                        <span class="sev c">Medium</span>
+                        <h3>API keys reuse after deletion</h3>
+                        <p>
+                            A high severity vulnerability was found in a web app when deleting a user from a compan group their API keys stay alive and can be reused to modify and delete information.
+                        </p>
+                        <div class="ft">
+                            <span>HackerOne</span>
+                        </div>
+                    </article>
+
+                    <article class="rep">
+                        <span class="sev h">Critical</span>
+                        <h3>Information disclosure</h3>
+                        <p>
+                            A misconfigured proxy leaks sensitive information including crypto API keys and addresses .
+                        </p>
+                        <div class="ft">
+                            <span>Hackerone</span>
+                        </div>
+                    </article>
+
+                    <article class="rep">
+                        <span class="sev m">Medium</span>
+                        <h3>Stored XSS in profile settings via SVG file upload</h3>
+                        <p>
+                            Unsanitized SVG image content led to the execution of arbitrary javascript code 
+                        </p>
+                        <div class="ft">
+                            <span>HackerOne</span>
+                
+                        </div>
+                    </article>
+
+                    <article class="rep">
+                        <span class="sev m">Medium</span>
+                        <h3>IDOR in an AI support bot </h3>
+                        <p>
+                            A chatbot feature could be enabled without proper authorization .
+                            
+                        </p>
+                        <div class="ft">
+                            <span>Hackerone</span>
+                            
+                        </div>
+                    </article>
+                    <article class ="rep">
+                        <span class="sev m">Medium</span>
+                        <h3>IDOR in AI chatbot chat</h3>
+                        <p>
+                            Another IDOR vulnerability in the same AI chatbot feature allowed an attacker to read other users' chat history without proper authorization.
+                        </p>
+                        <div class="ft">
+                            <span>HackerOne</span>
+                
+                        </div>
+                    </article>
+                    <article class ="rep">
+                        <span class="sev m">Medium</span>
+                        <h3>CSRF vulnerability in add to cart</h3>
+                        <p>
+                            A CSRF vulnerability was found in the "add to cart" feature, allowing an attacker to perform unauthorized actions on behalf of a user.
+                        </p>
+                        <div class="ft">
+                            <span>HackerOne</span>
+                
+                        </div>
+                    </article> 
+                    <article class ="rep">
+                        <span class="sev m">Critical</span>
+                        <h3>API leaks account keys and recovery data for any leaf_index</h3>
+                        <p>
+                            An API endpoint was found to leak sensitive account keys and recovery data for any leaf_index, posing a security risk.
+                        </p>
+                        <div class="ft">
+                            <span>HackerOne</span>
+                
+                        </div>
+                        </article>
+                        <article class ="rep">
+                        <span class="sev m">Low</span>
+                        <h3>Unauthenticated personalization event injection </h3>
+                        <p>
+                            An unauthenticated attacker could inject personalization events into the system, potentially affecting user experience and data integrity.
+                        </p>
+                        <div class="ft">
+                            <span>HackerOne</span>
+                
+                        </div>
+                    </article>
+        
+
+                </div>
+
+                <div class="row" style="margin-top:26px">
+                    <a class="btn p" href="https://medium.com/@LzR404" target="_blank" rel="noopener noreferrer">
+                        Follow on Medium
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- =========================================
+             CONTACT
+        ========================================== -->
+
+        <section class="ct" id="contact">
+            <div class="w">
+                <h2>My email address : </h2>
+
+                <a class="mail" id="mail" href="mailto:ayoubelkiri33@gmail.com">
+                    ayoubelkiri33@gmail.com
+                </a>
+
+                
+   
+
+                <div class="row">
+                    <button class="btn p" id="cp" type="button">
+                        Copy email
+                    </button>
+
+                    <a class="btn" href="https://www.linkedin.com/in/yourname">LinkedIn</a>
+                    <a class="btn" href="https://github.com/yourname">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+        <div class="w">
+            © <span id="yr">2026</span> Ayoub El-kiri · built to be hard to break
+        </div>
+    </footer>
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
